@@ -1,0 +1,6 @@
+.claude/
+node_modules/
+*.csv
+expenses-backup-*.json
+expenses-damaged.txt
+.env*
